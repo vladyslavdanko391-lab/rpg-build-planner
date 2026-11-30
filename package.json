@@ -1,5 +1,5 @@
 {
-  "name": "goit-js-hw-template",
+  "name": "rpg-build-planner",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,10 +8,10 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "author": "Alexander Repeta <alexander.repeta@gmail.com>",
+  "author": "Vladyslav Danko <vladuslavdanko391@gmail.com>",
   "license": "ISC",
   "devDependencies": {
-    "glob": "^13.0.6",
+    "glob": "^15.0.0",
     "postcss": "^8.5.28",
     "postcss-sort-media-queries": "^6.7.1",
     "prettier": "^3.4.2",
